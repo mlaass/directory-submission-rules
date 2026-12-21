@@ -25,7 +25,7 @@ Open its terms (usually in the footer) and the submit page, and search for:
 - "maker", "own or represent", "authorised": tells you whether a helper may submit for you.
 
 A longer write-up with the four groups (no third-party submissions / maker only / owner or someone authorised / silent) is
-on [plainlisted.netlify.app](https://plainlisted.netlify.app/directory-submission-rules.html?utm_source=github&utm_medium=oss&utm_campaign=017-directory-submissions).
+on [plainlisted.netlify.app](https://plainlisted.netlify.app/directory-submission-rules.html?utm_source=github-own&utm_medium=content&utm_campaign=017-directory-submissions).
 
 ## The table
 
@@ -148,5 +148,5 @@ on [plainlisted.netlify.app](https://plainlisted.netlify.app/directory-submissio
 
 ## About
 
-Collected by [Plainlisted](https://plainlisted.netlify.app/?utm_source=github&utm_medium=oss&utm_campaign=017-directory-submissions) (Top Focus LLC), a directory-submission service that submits only where a
+Collected by [Plainlisted](https://plainlisted.netlify.app/?utm_source=github-own&utm_medium=content&utm_campaign=017-directory-submissions) (Top Focus LLC), a directory-submission service that submits only where a
 directory's rules allow it. Data: CC BY 4.0 (quotes remain the directories' own text, quoted for reference). Code: none.
